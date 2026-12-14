@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthy Life | غذاؤك صحتك</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background: #f5faf5; color: #263b30; line-height: 1.8; }
+header { background: #176b45; color: white; padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.logo { font-size: 25px; font-weight: bold; }
+nav a { color: white; text-decoration: none; margin: 10px; }
+.hero { padding: 85px 10%; text-align: center; background: linear-gradient(135deg, #d9f4df, #effaf0); }
+.hero h1 { font-size: 42px; color: #176b45; }
+.hero p { margin: 15px auto; max-width: 650px; font-size: 18px; }
+button { background: #176b45; color: white; border: none; padding: 12px 25px; border-radius: 8px; cursor: pointer; margin-top: 15px; }
+section { padding: 55px 8%; }
+h2 { text-align: center; color: #176b45; margin-bottom: 30px; font-size: 30px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+.card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px #00000010; text-align: center; }
+.card .emoji { font-size: 42px; }
+.card h3 { color: #176b45; margin: 10px; }
+.plate { background: #e5f4e9; text-align: center; border-radius: 15px; padding: 30px; }
+.plate p { margin: 12px; }
+.tips { background: white; border-radius: 15px; padding: 25px; }
+.tips li { margin: 12px; }
+.quiz { background: #e5f4e9; text-align: center; border-radius: 15px; padding: 30px; }
+#result { font-weight: bold; margin-top: 15px; }
+footer { background: #176b45; color: white; text-align: center; padding: 25px; }
+@media (max-width: 600px) { .hero h1 { font-size: 30px; } header { justify-content: center; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🥗 Healthy Life</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#food">العناصر الغذائية</a>
+    <a href="#plate">الوجبة الصحية</a>
+    <a href="#tips">النصائح</a>
+  </nav>
+</header>
+<div class="hero" id="home">
+  <h1>غذاؤك صحتك 🌿</h1>
+  <p>اكتشف كيف تجعل غذاءك متوازناً وصحياً، وتعرّف على العادات التي تساعدك على بناء نمط حياة صحي ونشيط.</p>
+  <button onclick="document.getElementById('food').scrollIntoView({behavior: 'smooth'})">ابدأ رحلتك الصحية</button>
+</div>
+<section id="food">
+  <h2>العناصر الغذائية الأساسية</h2>
+  <div class="cards">
+    <div class="card"><div class="emoji">🥚</div><h3>البروتينات</h3><p>تساعد في بناء العضلات وإصلاح أنسجة الجسم.</p><p>المصادر: البيض، اللحوم، العدس، الحليب.</p></div>
+    <div class="card"><div class="emoji">🍞</div><h3>الكربوهيدرات</h3><p>تُعد مصدراً مهماً للطاقة التي يحتاجها الجسم.</p><p>المصادر: الأرز، الخبز، البطاطا، الشوفان.</p></div>
+    <div class="card"><div class="emoji">🥑</div><h3>الدهون الصحية</h3><p>تساعد في امتصاص بعض الفيتامينات وتدعم وظائف الجسم.</p><p>المصادر: زيت الزيتون، المكسرات، الأفوكادو.</p></div>
+    <div class="card"><div class="emoji">🥦</div><h3>الفيتامينات والمعادن</h3><p>تساهم في دعم المناعة وصحة العظام ووظائف الجسم.</p><p>المصادر: الخضراوات والفواكه.</p></div>
+  </div>
+</section>
+<section id="plate">
+  <h2>كيف تصنع وجبة متوازنة؟</h2>
+  <div class="plate"><div style="font-size: 65px">🍽️</div><p><b>نصف الطبق:</b> خضراوات وفواكه متنوعة.</p><p><b>ربع الطبق:</b> مصادر الحبوب الكاملة.</p><p><b>ربع الطبق:</b> مصادر البروتين.</p><p>يمكن إضافة مصادر الدهون الصحية حسب الحاجة.</p></div>
+</section>
+<section>
+  <h2>أهمية شرب الماء 💧</h2>
+  <div class="card"><div class="emoji">💧</div><p>يساعد الماء على تنظيم درجة حرارة الجسم، ونقل العناصر الغذائية، وتعويض السوائل التي يفقدها الجسم.</p><p>احرص على شرب الماء بانتظام وفق حاجتك.</p></div>
+</section>
+<section id="tips">
+  <h2>عادات غذائية صحية</h2>
+  <div class="tips"><ul><li>تناول مجموعة متنوعة من الأطعمة.</li><li>اجعل الخضراوات والفواكه جزءاً من وجباتك.</li><li>اختر الحبوب الكاملة بشكل متكرر.</li><li>قلل من المشروبات المحلاة والملح الزائد.</li><li>تناول الطعام بانتظام وبهدوء.</li><li>احرص على النوم والنشاط البدني.</li></ul></div>
+</section>
+<section>
+  <h2>اختبر معلوماتك 🧠</h2>
+  <div class="quiz"><h3>أي من التالي يُعد مصدراً جيداً للبروتين؟</h3><button onclick="check('wrong')">المشروبات الغازية</button><button onclick="check('right')">البيض</button><button onclick="check('wrong')">الحلوى</button><p id="result"></p></div>
+</section>
+<footer><h3>Healthy Life 🌿</h3><p>غذاء متوازن اليوم، وصحة أفضل غداً.</p><p>مشروع توعوي عن التغذية الصحية</p></footer>
+<script>
+function check(answer) {
+  const result = document.getElementById("result");
+  if (answer === "right") {
+    result.innerHTML = "✅ إجابة صحيحة! البيض مصدر للبروتين.";
+    result.style.color = "green";
+  } else {
+    result.innerHTML = "❌ حاول مرة أخرى!";
+    result.style.color = "red";
+  }
+}
+</script>
+</body>
+</html>
